@@ -1,0 +1,8 @@
+{
+  "name": "Citrus Meltdown Moon Sweeper",
+  "description": "A high-juice 3D arcade survival game blending lemon physics, rogue-lite upgrades, and minesweeper deduction mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
